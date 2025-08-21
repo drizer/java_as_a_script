@@ -1,4 +1,4 @@
-// HelloWorld.jsh
+// HelloWorld.jsh - jshell script to demonstrate a simple Java program
 
 // Define the HelloWorld class
 class HelloWorld {
